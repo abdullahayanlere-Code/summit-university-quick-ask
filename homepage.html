@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUMMIT QUICK ASK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-overlay"></div>
+    <div class="bg-image"></div>
+    
+    <nav class="navbar">
+        <div class="logo-container">
+            <img src="images/Summit logo.jpeg" alt="University Logo" class="school-logo">
+        </div>
+    </nav>
+
+    <main class="chat-container" id="chat-container">
+        <div id="chat-display" class="chat-display">
+            <section class="hero-section" id="welcome-screen">
+                <h1 id="typing-title"></h1>
+                <p>Your journey to excellence starts with a single question.</p>
+            </section>
+        </div>
+    </main>
+
+    <footer class="input-area">
+        <div class="footer-content">
+            <div class="input-group">
+                <input type="text" id="question" placeholder="ASK AWAY.." onkeypress="handleKeyPress(event)">
+                <button onclick="askQuestion()" id="askBtn">GO</button>
+            </div>
+            <p class="footer-note">WELCOME.</p>
+        </div>
+    </footer>
+
+    <script src="javascript.js"></script>
+</body>
+</html>
